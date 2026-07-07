@@ -1,0 +1,5 @@
+venv/
+*.csv
+archive.zip
+__pycache__/
+*.pkl
